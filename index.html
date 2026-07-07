@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- container -->
+    <div class="container-fluid">
+
+        <!-- navbar row -->
+        <div class="row px-sm-5">
+            <div class="col-sm-12 p-0">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#"><h1>Tour & Travels</h1></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Dropdown
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Service</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Contact</a>
+                                </li>
+                            </ul>
+                            <form class="d-flex" role="search">
+                                <input class="form-control me-2" type="search" placeholder="Search"
+                                    aria-label="Search" />
+                                <button class="btn btn-outline-success" type="submit">Search</button>
+                            </form>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <!-- hero section -->
+        <div class="row">
+            <div class="col-sm-12">
+                <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="10000">
+                            <img src="./image/image1.1.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="./image/image1.2.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./image/image1.3.png" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- our services section -->
+        <div class="row">
+            <div class="col-sm-5 mx-auto text-center my-5">
+                <h2>Our Services</h2>
+                <hr class="w-25 mx-auto">
+                <p>
+                    Discover amazing travel deals and exclusive discounts on your favorite destinations. Enjoy
+                    affordable holiday packages, luxury stays, and unforgettable experiences. Whether it's a family
+                    vacation or a solo trip, we have the perfect offer for you. Book today and make your dream journey a
+                    reality. ✈️🌍
+                </p>
+            </div>
+        </div>
+
+        <div class="row px-sm-5 pb-5">
+            <div class="col-sm-3 mx-auto">
+                <img class="rounded-4" style="width: 100%;" src="/image/image5.jpg" alt="">
+            </div>
+
+            <div class="col-sm-7 d-flex align-items-center flex-wrap justify-content-evenly mx-auto">
+                <div class="card p-2 py-3 bg-secondary-subtle border-0" style="width: 20rem;">
+                    <div class="card-body">
+                        <h6 class="card-subtitle mb-2 text-body-secondary">
+                            <i class="fa-solid fs-1 text-black fa-house-chimney-window"></i>
+                        </h6>
+                        <h5 class="card-title fw-bold my-3">🌎 Popular Destinations</h5>
+                        <p class="card-text">
+                            Discover breathtaking locations across the world at affordable prices.
+                        </p>
+                    </div>
+                </div>
+                <div class="card p-2 py-3 bg-secondary-subtle border-0" style="width: 20rem;">
+                    <div class="card-body">
+                        <h6 class="card-subtitle mb-2 text-body-secondary">
+                            <i class="fa-solid fs-1 text-black fa-house-chimney-window"></i>
+                        </h6>
+                        <h5 class="card-title fw-bold my-3">💰 Best Price Guarantee</h5>
+                        <p class="card-text ">
+                            Get the best travel deals without compromising on quality and comfort.
+                        </p>
+                    </div>
+                </div>
+                <div class="card p-2 py-3 bg-secondary-subtle border-0" style="width: 20rem;">
+                    <div class="card-body">
+                        <h6 class="card-subtitle mb-2 text-body-secondary">
+                            <i class="fa-solid fs-1 text-black fa-house-chimney-window"></i>
+                        </h6>
+                        <h5 class="card-title my-3 fw-bold">🚌 Comfortable Transport</h5>
+                        <p class="card-text">
+                            Travel with modern, safe, and comfortable transportation services.
+                        </p>
+                    </div>
+                </div>
+                <div class="card p-2 py-3 bg-secondary-subtle border-0" style="width: 20rem;">
+                    <div class="card-body">
+                        <h6 class="card-subtitle mb-2 text-body-secondary">
+                            <i class="fa-solid fs-1 text-black fa-house-chimney-window"></i>
+                        </h6>
+                        <h5 class="card-title my-3 fw-bold">⭐ Trusted by Travelers</h5>
+                        <p class="card-text">
+                            Thousands of happy customers trust us for memorable travel experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- stats -->
+        <div class="row px-sm-5 py-5 text-center">
+
+            <div class="col-sm-3 mb-4 px-sm-5">
+                <h3 class="fw-bold stats-number">6,421+</h3>
+                <span>Happy Travelers</span>
+            </div>
+            <div class="col-sm-3 mb-4">
+                <h3 class="fw-bold stats-number">300+</h3>
+                <span>Tour Destinations</span>
+            </div>
+            <div class="col-sm-3 mb-4">
+                <h3 class="fw-bold stats-number">1,250+</h3>
+                <span>Tour Packages</span>
+            </div>
+            <div class="col-sm-3 mb-4">
+                <h3 class="fw-bold stats-number">15+</h3>
+                <span>Years of Experience</span>
+            </div>
+
+        </div>
+
+        <!-- popular destination -->
+        <div class="row px-sm-5 px-3">
+            <div class="col-sm-12 mb-5 w-sm-50 mx-auto text-center">
+                <h2>Popular Destination</h2>
+                <hr class="w-25 mx-auto">
+            </div>
+
+            <div class="col-sm-3 mx-auto my-2 p-3 rounded-5"
+                style="background: url(./image/image1.png); height: 500px; background-size: 100% 100%">
+                <p class="fw-bold mb-0">River Bridge</p>
+                <p>London</p>
+            </div>
+            <div class="col-sm-3 mx-auto my-2 p-3 rounded-5"
+                style="background: url(./image/image2.png); height: 500px; background-size: 100% 100%">
+                <p class="fw-bold mb-0">Burj Khalifa</p>
+                <p>Dubai</p>
+            </div>
+            <div class="col-sm-3 mx-auto my-2 p-3 rounded-5"
+                style="background: url(./image/image3.png); height: 500px; background-size: 100% 100%">
+                <p class="fw-bold mb-0">Tower of Pisa</p>
+                <p>Italy</p>
+            </div>
+
+        </div>
+
+        <!-- testimonials -->
+
+        <div class="row bg-secondary-subtle my-5">
+            <div class="col-sm-4 my-5 text-center mx-auto">
+                <h2>Testimonials</h2>
+                <hr class="w-25 mx-auto">
+            </div>
+            <div class="col-sm-9 mb-4 mx-auto px-sm-5 text-center ">
+                <img style="width: 100px;" class="mx-sm-5 mb-3 mx-auto"
+                    src="https://cdn-icons-png.flaticon.com/512/4140/4140037.png" alt="">
+                <h3 class="my-3">Lukas delvin</h3>
+                <p>
+                    Our trip was absolutely amazing! Everything from hotel bookings to sightseeing was perfectly
+                    organized. The team provided excellent support throughout the journey, making our vacation
+                    stress-free and memorable. Highly recommended for anyone planning their next adventure!
+                </p>
+            </div>
+        </div>
+
+        <!-- offer and discount -->
+        <div class="row">
+            <div class="col-sm-5 mx-auto text-center">
+                <h2>Special offers & Discounts</h2>
+                <hr class="w-25 mx-auto">
+                <p>The entire travel experience exceeded our expectations. From comfortable accommodations to
+                    well-planned tours, everything was flawless. We can't wait to travel with this team again!</p>
+            </div>
+
+            <div class=" d-flex justify-content-evenly flex-wrap px-sm-5 my-3 my-sm-5">
+                <!-- card 1 -->
+                <div class="card border-0" style="width: 18rem;">
+                    <img src="image/image6.jpg" class="card-img-top rounded-5 h-75" alt="...">
+                    <div class="card-body">
+                        <p class="card-text my-0">
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            Thailand
+                        </p>
+                        <p class="my-0 fw-bold">Resort</p>
+                        <p class="fw-bold text-success">$520.00</p>
+                    </div>
+                </div>
+                <!-- card 1 -->
+                <div class="card border-0" style="width: 18rem;">
+                    <img src="./image/image7.jpg" class="card-img-top rounded-5 h-75" alt="...">
+                    <div class="card-body">
+                        <p class="card-text my-0">
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            Bali
+                        </p>
+                        <p class="my-0 fw-bold">Sunrise View</p>
+                        <p class="fw-bold text-success">$400.00</p>
+                    </div>
+                </div>
+                <!-- card 1 -->
+                <div class="card border-0" style="width: 18rem;">
+                    <img src="./image/image8.jpg" class="card-img-top rounded-5 h-75" alt="...">
+                    <div class="card-body">
+                        <p class="card-text my-0">
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            Dubai
+                        </p>
+                        <p class="my-0 fw-bold">Emirates Airlines</p>
+                        <p class="fw-bold text-success">$500.00</p>
+                    </div>
+                </div>
+                <!-- card 1 -->
+                <div class="card border-0" style="width: 18rem;">
+                    <img src="./image/image9.jpg" class="card-img-top rounded-5 h-75" alt="...">
+                    <div class="card-body">
+                        <p class="card-text my-0">
+                            <span>
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            London
+                        </p>
+                        <p class="my-0 fw-bold">Hotel Room</p>
+                        <p class="fw-bold text-success">$990.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- video section -->
+        <div class="row px-sm-5 my-5">
+            <div class="col-sm-6 text-center">
+                <video class="rounded-5" style="height: 640px; width: 400px;" controls>
+                    <source src="./image/video1.mp4">
+                </video>
+            </div>
+            <div class="col-sm-5 me-auto">
+                <h2 class="fw-bold mt-5">Take a look at tour video</h2>
+                <hr class="w-25">
+                <p>Experience the beauty of breathtaking destinations through our tour video. Explore stunning
+                    landscapes, luxury stays, and unforgettable adventures that make every journey truly special..</p>
+                <p>
+                    Whether you're planning a family vacation, a romantic getaway, or an exciting solo trip, our
+                    carefully designed travel packages offer comfort, convenience, and memories that last a lifetime.
+                </p>
+                <ul type="circle" style="height: 300px;"
+                    class="d-flex flex-wrap flex-column gap-sm-4 align-content-evenly align-items-start justify-content-start">
+                    <li>🌍 Explore Beautiful Destinations.</li>
+                    <li>✈️ Affordable Travel Packages.</li>
+                    <li>🏨 Luxury Hotels & Resorts.</li>
+                    <li>🚌 Comfortable Transportation.</li>
+                    <li>📸 Guided Sightseeing Tours.</li>
+                    <li>🍽️ Delicious Local Cuisine.</li>
+                    <li>🛡️ Safe & Secure Travel.</li>
+                    <li>💬 24/7 Customer Support.</li>
+                    <li>💰 Best Price Guarantee.</li>
+                    <li>⭐ Trusted by Thousands of Travelers.</li>
+
+                </ul>
+
+                <button class="btn text-white rounded-4" style="background-color: rgb(26, 0, 128);">Get Started</button>
+            </div>
+        </div>
+
+        <!-- get in touch -->
+        <div class="row py-5 px-sm-5" style="background-color: rgb(26, 0, 128);">
+            <div class="col-sm-8 mx-auto text-white text-center">
+                <h2>
+                    Start Your Next Adventure Today!
+                </h2>
+                <p>
+                    Discover amazing destinations, exclusive travel deals, and unforgettable experiences. Plan your dream vacation with us and create memories that last a lifetime.
+                </p>
+                <button class="btn rounded-pill border-1 border-white text-white">Book Now</button>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div class="row py-5 px-sm-5">
+            <div class="col-sm-3 mx-auto">
+                <h5 class="fw-bold">About Tour</h5>
+                <p>We provide unforgettable travel experiences with affordable tour packages, luxury accommodations, and exceptional customer service to make every journey memorable.</p>
+                <div class="fs-5">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-snapchat"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+            <div class="col-sm-1 mx-auto">
+                <h6 class="fw-bold mb-3">Pages</h6>
+                <p class="my-1">Blog</p>
+                <p class="my-1">Contact</p>
+                <p class="py-1">About</p>
+            </div>
+            <div class="col-sm-1 mx-auto">
+                <h6 class="fw-bold mb-3">Resources</h6>
+                <p class="my-1">Blog</p>
+                <p class="my-1">Contact</p>
+                <p class="py-1">About</p>
+            </div>
+            <div class="col-sm-3 mx-auto">
+                <h6 class="fw-bold mb-3">Contact</h6>
+                <p class="my-1"> <i class="fa-solid text-body-secondary fa-envelope"></i> mail@gmail.com</p>
+                <p class="my-1"><i class="fa-solid text-body-secondary fa-phone"></i> 7817095043</p>
+                <p class="py-1"> <i class="fa-solid text-body-secondary fa-location-dot"></i> aliganj sector O , Lucknow
+                </p>
+            </div>
+
+            <div class="col-sm-6 mt-3 text-center mx-auto">
+                Copyright &copy; 2026. All rights reserved.
+                <br>
+                <p>Created with ❤️ by <span class="text-danger">#Satyam Sahani.</span></p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
